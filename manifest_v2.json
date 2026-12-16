@@ -1,0 +1,210 @@
+{
+  "item": {
+    "id": "979812130502",
+    "restype": "watchface",
+    "name": "山河初醒",
+    "description": "一轮朝阳，唤醒雪峰、云海、松林与江峡。山脊迎光，江流映日，四幅山河各有自己的晨色。\n\n亮屏显示时间、星期、日期和电量。息屏保留时间、星期、日期，以及日轮和山水暗纹。\n\n长按表盘，进入编辑，在「样式」中滑动切换主题并保存。开启设备的息屏显示后，息屏会随主题一起切换。",
+    "preview": [
+      "media/themes.jpg",
+      "media/devices.jpg",
+      "media/aod.jpg",
+      "media/use.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/astrobox-cover.jpg",
+    "author": [
+      {
+        "name": "A_WU",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "山河初醒交流群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=KBiK%2BVDM58VTDj5%2BXlf0a1uFW%2FcQAsYIuOJeFwvf0nbpG8uE84Sw6pRM7XjVVKnY&busi_data=eyJncm91cENvZGUiOiI5MTM1OTUyNzYiLCJ0b2tlbiI6Inh1WEdrdHRmckpTZ1hSUFBsNEs3cnNkVTM1OHNIRWw3QkJJaDJOOUtLS0k5bVI0OE5PZHV2RnZBdFRxWmhtOGUiLCJ1aW4iOiI5MzU0MjA2ODQifQ%3D%3D&data=4hItjYDblOib750xdbPh7b7b5m7ymXQ-kRJ7YwDsTTe-W-gYUm-P6Blz_WJ5eG0Q8OsyshoMTWp6nOf5RUK7QA&svctype=4&tempid=h5_group_info",
+      "icon": "users-three"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-pro-1.0.0-c2.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-pro-1.0.0-c2.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-band9-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-band10-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-band10-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-band10-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-band10-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-rw-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-rw-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-rw-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-round-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-round-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-round-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-round-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-round-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/MountainRiverDawn-round480-1.0.0-c1.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发版本，四款晨光主题和对应息屏。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
